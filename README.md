@@ -1,9 +1,9 @@
 # AI + DevOps Projects 🚀
 
-> 12 production-ready projects combining DevOps automation with AI capabilities
+> 10 production-ready projects combining DevOps automation with AI capabilities
 
 **By:** [ThinkWithOps](https://youtube.com/@thinkwithops)  
-**Status:** 🚧 In Progress (10/12 completed)
+**Status:** ✅ Complete (10/10)
 
 ---
 
@@ -20,7 +20,7 @@
 | 05 | **[AI Terraform Generator](./05-ai-terraform-generator/)** | Natural language → IaC | Terraform, Python | ✅ Complete |
 | 06 | **[AI Incident Commander](./06-ai-local-incident-commander/)** | Auto-respond to incidents | Ollama, psutil, Python | ✅ Complete |
 
-### Phase 2: Advanced (Projects 7-12)
+### Phase 2: Advanced (Projects 7-10)
 
 | # | Project | What It Does | Tech | Status |
 |---|---------|-------------|------|--------|
@@ -28,8 +28,6 @@
 | 08 | **[AI Pipeline War Room](./08-ai-pipeline-war-room/)** | 3 agents fight over your pipeline — Commander resolves | asyncio, Rich, Ollama, Python | ✅ Complete |
 | 09 | **[AI DB Query Optimizer](./09-ai-db-query-optimizer/)** | Find slow queries, AI diagnoses + rewrites SQL | Streamlit, PostgreSQL, Ollama, Python | ✅ Complete |
 | 10 | **[AI Infrastructure Auditor](./10-ai-infrastructure-auditor/)** | DevSecOps platform — scans K8s, Docker Compose, Terraform for security issues | Streamlit, PyYAML, Ollama, Python | ✅ Complete |
-| 11 | **AI Security Compliance Checker** | Auto-check security policies | Python, AWS | ⏳ Planned |
-| 12 | **AI Deployment Predictor** | Predict deployment risk | Python, ML | ⏳ Planned |
 
 ---
 
@@ -67,7 +65,7 @@ Each project has a corresponding tutorial on YouTube:
 
 ## 💰 Cost
 
-**Total cost for all 12 projects: $0**
+**Total cost for all 10 projects: $0**
 
 - ✅ Ollama (free local AI)
 - ✅ AWS Free Tier
